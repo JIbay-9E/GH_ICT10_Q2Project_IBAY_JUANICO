@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade calculator</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+<script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+<link rel="stylesheet" type="text/css" href="style.css">
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+	
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <div id="navbar">
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="grades.html">Grades</a></li>
+            <li><a href="clubs.html">Clubs</a></li>
+        <ul>
+            <form class="d-flex">
+                <img src="logo.png" alt="Logo" height="100px">
+                <input class="form-control me-2" type="text" placeholder="Search">
+                <button class="btn btn-primary" type="button">Search</button>
+              </form>
+     </div>
+
+    
+
+    
+
+    <div id="output" class="container mb-4 mt-3">
+        <div style="background:#4c93dba2; padding:18px; border-radius:8px; box-shadow:0 6px 18px rgba(0,0,0,0.08);">
+        <h1>Grade Calculator</h1>
+
+    <h2>Enter your scores:</h2>
+
+    <form>
+        <label>Math:</label>
+        <input id="math" type="number" placeholder="Enter Math score"><br>
+        <label>Science:</label>
+        <input id="science" type="number" placeholder="Enter Science score"><br>
+        <label>English:</label>
+        <input id="english" type="number" placeholder="Enter English score"><br>
+        <label>Social Studies:</label>
+        <input id="social_studies" type="number" placeholder="Enter Social Studies score"><br>
+    </form>
+
+    <input type="button" value="Calculate Grade" py-click="calculate_grade">
+    </div>
+    </div>
+    
+
+    <py-script src="main.py"></py-script>
+    
+</body>
+</html>
